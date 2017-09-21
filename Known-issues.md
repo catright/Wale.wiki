@@ -1,5 +1,5 @@
 ## Fail of Audio device
-issue. Now finding a reason.
+Now finding a reason.
 ### Temporary solution
 1. Right click to start menu.
 2. Click run
