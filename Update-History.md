@@ -1,5 +1,22 @@
 # Update History
 ## WPF Versions
+### 0.3.10, 20/01/19
+changed process priority selecter – normal, above, high
+changed to don’t set volume 0.01 on newly added session.
+changed some default values on setting
+### 0.3.9-P,21/11/2018
+added ProcessPriorityAboveNormal feature
+### 0.3.8-P,19/11/2018
+exclude winform project on build process
+fixed improper operation on config page
+### 0.3.7-B,15/7/2018
+fixed main title to show app version
+### 0.3.6-B,15/7/2018
+added ‘audacity’ to exclude list
+changed main title to show app version
+### 0.3.5-B,04/30/2018
+added ‘obs64’ to exclude list
+changed default volume would be untouched when recognized a new session is in excluded list
 ### 0.3.4-B,04/15/2018
 fixed which changing master volume when adjust session volume
 ### 0.3.3-B,03/31/2018
@@ -11,12 +28,12 @@ handled delay when register run at windows start up option
 ### 0.3.0-B,11/7/2017
 conversion to WPF
 ## Winform Versions
-### 0.2.11-A,10/27/2017 - Last Winform Version
+### 0.2.11-A,10/27/2017 - Last winform version
 deleted mouse wheel control on session tab temporarily
 fixed mousewheel event on main window, master volume is only controlled on master tab from now on
 ### 0.2.10-A,10/27/2017
 changed session update data
-### 0.2.9-B,10/26/2017
+### 0.2.9-B,10/26/2017 - Last released winform version
 versioning for pre-release
 ### 0.2.9-A,10/25/2017
 removed process check because of cpu usage impact, this results that shows unhandled sessions such as windows edge.
