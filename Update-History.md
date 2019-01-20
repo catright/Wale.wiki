@@ -1,5 +1,12 @@
 # Update History
 ## WPF Versions
+### 0.4.0, 21/01/2019
+removed test -self signed- code signing, temporal
+fixed incorrect installer and portable package issue. now app would be installed correctly.
+### 0.3.12, 21/01/2019
+added test -self signed- code signing
+### 0.3.11, 20/01/2019
+changed log directory to %appdata% from %userprofile%
 ### 0.3.10, 20/01/19
 changed process priority selecter – normal, above, high
 changed to don’t set volume 0.01 on newly added session.
