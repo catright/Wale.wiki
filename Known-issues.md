@@ -1,5 +1,5 @@
 ## Fail of Audio device
-Not reported currently after windows update to 1709(16299.192) at least
+**Not reported currently after windows version 1709(16299.192) or later**
 ### Temporary solution
 1. Right click to start menu.
 2. Click run
