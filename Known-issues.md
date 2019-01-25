@@ -1,3 +1,6 @@
+## Virus False Positive
+**SOME ANTI-VIRUSES MARKS WALE(later than 0.3.4) AS FALSE POSITIVE. The app is COMFIRMED AS VIRUS FREE via full analysis by F-Secure and BitDefender. _Jan 25, 2019._**
+
 ## Fail of Audio device
 **Not reported currently after windows version 1709(16299.192) or later**
 ### Temporary solution
