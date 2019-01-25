@@ -11,7 +11,7 @@
 ### 0.3.11, 20/01/2019
 * changed log directory to %appdata% from %userprofile%
 ### 0.3.10, 20/01/19
-* changed process priority selecter – normal, above, high
+* changed process priority selecter – normal, above, high. default is high.
 * changed to don’t set volume 0.01 on newly added session.
 * changed some default values on setting
 ### 0.3.9-P, 21/11/2018
