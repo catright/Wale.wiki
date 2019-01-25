@@ -1,7 +1,7 @@
 # Update History
 ## WPF Versions
 ### 0.4.1, 24/01/2019
-* fixed tab select event to relocate each tab items
+* fixed tab select event to relocate window for each tab items
 * added test -self signed- code signing
 ### 0.4.0, 21/01/2019
 * removed test -self signed- code signing, temporal
