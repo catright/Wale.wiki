@@ -1,6 +1,6 @@
 # HELP
 ## Main
-you can find app log on log tab, detailed log on %userprofile%\Documents\WaleAudioControl
+you can find app log on log tab, detailed log on %appdata%\WaleAudioControl
 ### MASTER CONTROL
 Controls volume of current default render device with mouse wheel on anywhere of master tab. Control step is on small textbox which a left one of two of them.
 Click ‘Set Volume’ button to set a volume of current default render device, target volume is on bigger textbox which a right one of two of them.
