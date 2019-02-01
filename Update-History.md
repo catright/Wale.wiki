@@ -1,5 +1,8 @@
 # Update History
 ## WPF Versions
+### 0.4.2, 02/02/2019
+* fixed to set process priority at startup
+* changed main page UI. customized slider and progress bars
 ### 0.4.1, 24/01/2019
 * fixed tab select event to relocate window for each tab items
 * added test -self signed- code signing
