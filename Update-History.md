@@ -1,5 +1,8 @@
 # Update History
 ## WPF Versions
+### 0.4.3, 05/02/2019
+* added wiki link to open browser or to copy to clipboard on help page
+* some minor updates
 ### 0.4.2, 02/02/2019
 * fixed to set process priority at startup
 * changed main page UI. customized slider and progress bars
