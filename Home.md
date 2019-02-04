@@ -1,34 +1,47 @@
-# HELP
-## Main
+# Usage
+Wale will try to adjust all sound generating processes' peak level to '_Target: yellow bar on View(F2) page_' level. You can change _Target_ to your preferred level.
+
+However, Wale uses windows volume system for now, which means the app only can control volume between 0.0\~1.0. Hence, if you set _Target_ to near 1.0, then Wale could not control volume, because all processes' peak levels are always less than or equal to _Target_. So, you should lower _Target_ a little. Suggested _Target_ level is 0.25\~0.5 (-6dB\~-3dB).
+
+**Caution!** Too low _Target_ may cause sudden hugely loud sound. Low _Target_ means quieter output sound from your windows system. Then, you may need to increase the volume of your hardware such as speaker to hear the sound. In this situation, uncontrolled process would make very loud sound caused by some trouble of sound system include unintentional stop of Wale.
+
+# Wale System Description
+## View(F2)
+### MASTER CONTROL - Left pane
+Controls volume of current default render device with mouse wheel on anywhere of master tab. Control step is on small textbox which a left one of two of them.  
+Click ‘Set Volume’ button to set a volume of current default render device, target volume is on bigger textbox which a right one of two of them.  
+AlwaysTop(F7): window would be always on top  
+StayOn(F8): window does not close automatically  
+DetailView(F9): detailed mode for session pane  
+### SESSION(APPLICATION) CONTROL - Right pane
+Click checkbox or session name to include to or exclude from auto control list.  
+Click number to cycle values to volume, peak, average peak or relative volume when not detailed mode.  
+Use mouse wheel to change relative volume of each session.
+
+## Config(F3)
+* UI Update: update interval of main UI and audio status  
+ Auto Control: auto control interval  
+ GC Interval: garbage collection interval  
+ Target Level: target peak to equalization  
+ Up Rate: rate of volume raising per second  
+ Kurtosis: kurtosis for reciprocal functions  
+ Function:  
+ _**linear**=`V+(R-R*V)`_  
+ _**sliced linear**=`(V<V_B)? V+A*V+R ∶ V+B*(V-1) [A=R-R/V_B][B=R*V_B/(V_B-1)]`_  
+ _**reciprocal**=`V+R*1/(K+(1-K)*V-1) [if (K==1&&V==0) reciprocal=99]`_  
+ _**fixed reciprocal**=`V+R*((K+(1-K)*V)^(1/(Log_2(K)))-1) [if (K==0) fixed reciprocal=input][if (K==1) fixed reciprocal=input+R]`_  
+ _where V=Volume,R=UpRate,B=Base Volume,K=Kurtosis_  
+* Graph: graph for current volume raising function, yellow is base, blue is current, red is new(you want to set)  
+
+* Average Time: past time to compute average  
+ Min Peak Level: minimum peak to compute average  
+ Average Enabled: On/Off average computing, _should always on_  
+ Auto Control Enabled: On/Off Auto Session(App) volume control, _should always on_  
+  
+* Run at Windows Startup: run at windows start  
+ Detailed View: view mode for main window.  
+ Detailed Log: log more detailed information on file. for future  
+ Priority: process priority for Wale.
+
+## Log(F4)
 you can find app log on log tab, detailed log on %appdata%\WaleAudioControl
-### MASTER CONTROL
-Controls volume of current default render device with mouse wheel on anywhere of master tab. Control step is on small textbox which a left one of two of them.
-Click ‘Set Volume’ button to set a volume of current default render device, target volume is on bigger textbox which a right one of two of them.
-Check AlwaysTop checkbox to set a form always visible.
-Check StayOn checkbox to set the form does not close automatically
-### SESSION(APPLICATION) CONTROL
-Click checkbox or session(app) name to include to or exclude from auto control list.
-Click number to cycle values to volume, peak, average peak or relative volume.
-Use mouse wheel to change relative volume of each session(app).
-## Config
-* UI Update: update interval of main UI and audio status
-* Auto Control: auto control interval
-* GC Interval: garbage collection interval
-* Base Level: target peak to equalization
-* Up Rate: rate of volume raising per second
-* Kurtosis: kurtosis for reciprocal functions
-* Function:  
- _**linear**=V+(R-R*V)_  
- _**sliced linear**=(V<V_B)? V+A*V+R ∶ V+B*(V-1) [A=R-R/V_B][B=R*V_B/(V_B-1)]_  
- _**reciprocal**=V+R*1/(K+(1-K)*V-1) [if (K==1&&V==0) reciprocal=99]_  
- _**fixed reciprocal**=V+R*((K+(1-K)*V)^(1/(Log_2(K)))-1) [if (K==0) fixed reciprocal=input][if (K==1) fixed reciprocal=input+R]_  
- where V=Volume,R=UpRate,B=Base Volume,K=Kurtosis
-* Average Time: past time to compute average
-* Min Peak Level: minimum peak to compute average
-* Average Enabled: On/Off average computing
-* Auto Control Enabled: On/Off Auto Session(App) volume control
-
-* Run at Windows Startup: run at windows start
-* Detailed View: view mode for main window.
-
-* Graph: graph for current volume raising function, yellow is base, blue is current, red is new(you want to set)
