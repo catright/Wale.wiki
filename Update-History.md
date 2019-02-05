@@ -1,5 +1,12 @@
 # Update History
 ## WPF Versions
+### 0.4.4, 06/02/2019
+* changed term of Base level to Target level
+* changed default number on session when not detailed to average peak from volume
+* changed to unset auto included flag for excluded processes
+* changed log page, help window, license window design
+* added average peak bar on peak bar
+* some minor updates
 ### 0.4.3, 05/02/2019
 * added wiki link to open browser or to copy to clipboard on help page
 * some minor updates
