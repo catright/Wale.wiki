@@ -1,5 +1,14 @@
 # Update History
 ## WPF Versions
+### 0.5.0, 07/02/2019
+* changed some update methods to event driven, now only active sessions are added to view page, and removed when it expired
+* changed default AC interval to 3ms from 33ms
+* changed default Average time to 3000ms from 8000ms
+* changed default UI update interval to 100ms from 250ms
+* changed update intervals to double from int
+* changed update average params when config is changed 
+* added debug panel on main View page
+* minor updates for code efficiency
 ### 0.4.4, 06/02/2019
 * changed term of Base level to Target level
 * changed default number on session when not detailed to average peak from volume
