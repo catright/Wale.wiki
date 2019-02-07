@@ -19,9 +19,9 @@ Click number to cycle values to volume, peak, average peak or relative volume wh
 Use mouse wheel to change relative volume of each session.
 
 ## Config(F3)
-* UI Update: update interval of main UI and audio status  
- Auto Control: auto control interval  
- GC Interval: garbage collection interval  
+* UI Update [ms]: update interval of main UI and audio status  
+ Auto Control [ms]: auto control interval, a value lower than 15ms is worthless due to the limitation of windows system  
+ GC Interval [ms]: garbage collection interval  
  Target Level: target peak to equalization  
  Up Rate: rate of volume raising per second  
  Kurtosis: kurtosis for reciprocal functions  
