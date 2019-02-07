@@ -1,5 +1,12 @@
 # Update History
 ## WPF Versions
+### 0.5.2, 08/02/2019
+* changed to add all sessions to view page 
+* changed to slower dev panel update
+* changed help page up to date
+* minor updates for processing power efficiency
+### 0.5.1, 07/02/2019
+* changed default AC interval to 15ms from 3ms
 ### 0.5.0, 07/02/2019
 * changed some update methods to event driven, now only active sessions are added to view page, and removed when it expired
 * changed default AC interval to 3ms from 33ms
