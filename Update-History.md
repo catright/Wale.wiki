@@ -1,5 +1,14 @@
 # Update History
 ## WPF Versions
+### 0.5.3, Feb 08 2019
+* fixed volume control equation, final output volume may be louder than previous versions.
+* fixed relative volume for each session, relative can modify session volume between x0.5~x2.
+* changed master volume as slider from progress bar
+* changed default value of master volume interval to 0.05 from 0.1
+* changed session panel to stackpanel from grid
+* added relative bar on session panel
+* added ExcList on settings
+* minor updates for code efficiency
 ### 0.5.2, 08/02/2019
 * changed to add all sessions to view page 
 * changed to slower dev panel update
