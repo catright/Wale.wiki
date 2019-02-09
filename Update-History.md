@@ -1,5 +1,7 @@
 # Update History
 ## WPF Versions
+### 0.5.4, Feb 09 2019
+* fixed UI for device which is not standard resolution
 ### 0.5.3, Feb 08 2019
 * fixed volume control equation, final output volume may be louder than previous versions.
 * fixed relative volume for each session, relative can modify session volume between x0.5~x2.
