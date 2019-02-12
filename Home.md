@@ -1,7 +1,7 @@
 # Usage
 Wale tries to adjust all sound generating processes' peak level to '_Target: yellow bar on View(F2) page_' level. You can change _Target_ to your preferred level.
 
-However, Wale uses windows volume system for now, which means the app only can control volume between 0.0\~1.0. Hence, if you set _Target_ to near 1.0, then Wale could not control volume, because all processes' peak levels are always less than or equal to _Target_. So, you should lower _Target_ a little. Suggested _Target_ level is 0.25\~0.5 (-6dB\~-3dB).
+However, Wale uses windows volume system for now, which means the app only can control volume between 0.0\~1.0. Hence, if you set _Target_ to near 1.0, then Wale could not control volume, because all processes' peak levels are always less than or equal to _Target_. So, you should lower _Target_ a little. Suggested _Target_ level is about 0.25(-6dB). Default is 0.15(-8dB).
 
 > **Caution!** Too low _Target_ may cause sudden hugely loud sound. Low _Target_ means quieter output sound from your windows system. Then, you may need to increase the volume of your hardware such as speaker to hear the sound. In this situation, uncontrolled process would make very loud sound caused by some trouble of sound system include unintentional stop of Wale.
 
