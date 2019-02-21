@@ -13,13 +13,13 @@ However, Wale uses windows volume system for now, which means the app only can c
 
 # Wale System Description
 ## View(F2)
-### MASTER CONTROL - Left pane
+### MASTER CONTROL - Left panel
 Controls volume of current default render device with mouse wheel on anywhere of master tab. Control step is on small textbox which a left one of two of them.  
 Click ‘Set Volume’ button to set a volume of current default render device, target volume is on bigger textbox which a right one of two of them.  
 AlwaysTop(F7): all windows would be always on top  
 StayOn(F8): keep open the main window  
 DetailView(F9): more detailed information on session data  
-### SESSION(APPLICATION) CONTROL - Right pane
+### SESSION(APPLICATION) CONTROL - Right panel
 Click checkbox or session name to include to or exclude from auto control list.  
 Click number to cycle values to volume, peak, average peak or relative volume when not detailed mode.  
 Use mouse wheel to change relative volume of each session.  
