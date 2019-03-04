@@ -1,15 +1,26 @@
 # Usage
 Wale tries to adjust all sound generating processes' peak level to **Target**_-Yellow bar-_ level. You can change **Target** to your preferred level.
 
-However, Wale uses windows volume system for now, which means the app only can control volume between 0.0\~1.0. Hence, if you set **Target** to near 1.0, then Wale could not control volume, because all processes' peak levels are always less than or equal to _Target_. So, you should lower **Target** a little. Suggested **Target** level is about 0.25(-12dB). Default is 0.15(-16.5dB).
+However, Wale uses windows volume system for now, which means the app only can control volume between 0.0\~1.0. Hence, if you set **Target** to near 1.0, then Wale could not control volume, because all processes' peak levels are always less than or equal to _Target_. So, you should lower **Target** a little. Default **Target** level is 0.15(-16.5dB).
 
 > **Caution!** Too low **Target** may cause sudden hugely loud sound. Low **Target** means quieter output sound from your windows system. Then, you may need to increase the volume of your hardware such as speaker to hear the sound. In this situation, uncontrolled process would make very loud sound caused by some trouble of sound system include unintentional stop of Wale.
-
-> If you want that Wale works more actively, lower the **Target** to around 0.05(-26dB) on your own risk. Please be sure to aware of above caution.
 
 * Click blue checkbox on the session to uncheck it if you want to exclude some session from auto control. This exclusion is _not saved_ when Wale is closed.
 * Click process name or white checkbox on the session to mute it. The mute state is saved in the process itself so _kept_ when Wale is closed.
 * You can use your mouse wheel to adjust **Relative**_-White bar-_ volume  for each session. **Relative** value is _not saved_ when Wale is closed.
+
+***
+
+# Tips
+### If you want that Wale works more actively
+Lower the **Target** to around 0.05(-26dB) on your own risk.  
+_Please be sure to be aware of above Caution!_
+
+### Exclude the app from auto control for permanently.
+This setting would be cleared when you update the app.
+1. Open user.config file under most latest %userprofile%\Appdata\Local\WALE\Wale.exe~~~\version
+2. Find `ExcList` paragraph, It should have some strings such as `ShellExperienceHost`, `Windows Shell Experience Host`.
+3. Add new `<string>process name which you want to exclude</string>` to inside of `ArrayOfString`.
 
 ***
 
