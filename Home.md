@@ -5,6 +5,8 @@ However, Wale uses windows volume system for now, which means the app only can c
 
 > **Caution!** Too low **Target** may cause sudden hugely loud sound. Low **Target** means quieter output sound from your windows system. Then, you may need to increase the volume of your hardware such as speaker to hear the sound. In this situation, uncontrolled process would make very loud sound caused by some trouble of sound system include unintentional stop of Wale.
 
+> If you want that Wale works more actively, lower the **Target** to around 0.05 on your own risk. Please be sure to aware of above caution.
+
 * Click blue checkbox on the session to uncheck it if you want to exclude some session from auto control. This exclusion is _not saved_ when Wale is closed.
 * Click process name or white checkbox on the session to mute it. The mute state is saved in the process itself so _kept_ when Wale is closed.
 * You can use your mouse wheel to adjust **Relative**_-White bar-_ volume  for each session. **Relative** value is _not saved_ when Wale is closed.
