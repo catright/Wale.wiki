@@ -1,6 +1,8 @@
 # Before use
 ### First
-If you just want to control every apps manually, I recommend _Ear Trumpet_ which is much more stable, fancy, and easy to use. I also using it more than several years. The purpose of Wale is automatic control of system wide sound output.
+If you just want to control every apps manually, I recommend _EarTrumpet_ which is much more stable, fancy, and easy to use. I also using it more than several years. You can download it on Microsoft store.
+
+The purpose of Wale is automatic control of system wide sound output.
 
 ### Second
 If your sound card driver provides '_Loudness Equalization_' or its equivalent, please use it. Your driver is also much more reliable and easy to use. Many sound drivers support this feature these days. Most of them can be accessed by following way.
