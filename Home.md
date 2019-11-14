@@ -1,3 +1,19 @@
+# Before use
+### First
+If you just want to control every apps manually, I recommend _Ear Trumpet_ which is much more stable, fancy, and easy to use. I also using it more than several years. The purpose of Wale is automatic control of system wide sound output.
+
+### Second
+If your sound card driver provides '_Loudness Equalization_' or its equivalent, please use it. Your driver is also much more reliable and easy to use. Many sound drivers support this feature these days. Most of them can be accessed by following way.
+
+1. Open Sound setting panel. Fastest way is _**Run**(Win+R)_ `control mmsys.cpl sounds`
+2. Double click to open your playback device.
+3. Switch to _Enhancements_ tab.
+4. Check _Loudness Equalization_.
+
+Accessing method varies with sound card vendors. On-board sound card users also use this feature same way.
+
+***
+
 # Usage
 Wale tries to adjust all sound generating processes' peak level to **Target**_-Yellow bar-_ level. You can change **Target** to your preferred level.
 
@@ -18,7 +34,7 @@ _Please be sure to be aware of above Caution!_
 
 ### Exclude the app from auto control for permanently.
 This setting would be cleared when you update the app.
-1. Open user.config file under most latest %userprofile%\Appdata\Local\WALE\Wale.exe~~~\version
+1. Open `user.config` file under most latest `%userprofile%\Appdata\Local\WALE\Wale.exe~\{recent version}\`
 2. Find `ExcList` paragraph, It should have some strings such as `ShellExperienceHost`, `Windows Shell Experience Host`.
 3. Add new `<string>process name which you want to exclude</string>` to inside of `ArrayOfString`.
 
