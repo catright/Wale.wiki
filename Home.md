@@ -57,13 +57,14 @@ Use mouse wheel to change relative volume of each session.
 Relative is kept between -1~1. And Final volume is multiplied by `(2^Relative)`.
 
 ## Config(F3)
+### Audio  
 * UI Update [ms]: update interval of main UI and audio status, lower this if you want more smooth UI  
- Auto Control [ms]: auto control interval, Wale will consume more CPU power if this value is lower  
- GC Interval [ms]: garbage collection interval  
- Target Level: target peak level to equalization  
- Up Rate: rate of volume raising per second  
- Kurtosis: kurtosis for reciprocal functions  
- Function:  
+* Auto Control [ms]: auto control interval, Wale will consume more CPU power if this value is lower  
+* GC Interval [ms]: garbage collection interval  
+* Target Level: target peak level to equalization  
+* Up Rate: rate of volume raising per second  
+* Kurtosis: kurtosis for reciprocal functions  
+* Function:  
  _**linear**=`V+(R-R*V)`_  
  _**sliced linear**=`(V<V_B)? V+A*V+R ∶ V+B*(V-1) [A=R-R/V_B][B=R*V_B/(V_B-1)]`_  
  _**reciprocal**=`V+R*1/(K+(1-K)*V-1) [if (K==1&&V==0) reciprocal=99]`_  
@@ -72,14 +73,18 @@ Relative is kept between -1~1. And Final volume is multiplied by `(2^Relative)`.
 * Graph: graph for current volume raising function, yellow is base, blue is current, red is new(you want to set)  
 
 * Average Time: peak collection time to compute average  
- Min Peak Level: minimum peak to control the session  
- Average Enabled: On/Off average computing, _should always on_  
- Auto Control Enabled: On/Off Auto Session(App) volume control, _should always on_  
+* Min Peak Level: minimum peak to control the session  
+* Average Enabled: On/Off average computing, _should always on_  
+* Static Mode: When checked, Stops normalizing and set all apps' volume to Target level. Wale's audio controller works along UIUpdateInterval(100ms in default) rather than AutoControlInterval(15ms in default).  
+* Auto Control Enabled: On/Off Auto Session(App) volume control, _should always on_  
+* Collapse Sub Sessions: _(still on progress)_ When checked, Merge all sessions used by specific app to one representative process, and control them together.  
   
+### Window
 * Run at Windows Startup: run at windows start  
- Detailed View: view mode for main window.  
- Detailed Log: log more detailed information to file. _not used, for future_  
- Priority: process priority for Wale.
+* Show Session Icon: show session icon on session control panel  
+* Detailed View: view mode for main window.  
+* Detailed Log: _(still on progress)_ log more detailed information to file.
+* Priority: process priority for Wale.
 
 ## Log(F4)
 you can find app log on log tab, detailed log on %appdata%\WaleAudioControl
