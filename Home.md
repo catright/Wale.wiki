@@ -39,6 +39,7 @@ This setting would be cleared when you update the app.
 1. Open `user.config` file under most latest `%userprofile%\Appdata\Local\WALE\Wale.exe~\{recent version}\`
 2. Find `ExcList` paragraph, It should have some strings such as `ShellExperienceHost`, `Windows Shell Experience Host`.
 3. Add new `<string>process name which you want to exclude</string>` to inside of `ArrayOfString`.
+> Here is already excluded apps `audacity, obs64, Studio One, shotcut, Resolve, Cakewalk, amddvr, ShellExperienceHost, Windows Shell Experience Host`
 
 ***
 
