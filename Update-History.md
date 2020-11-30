@@ -1,5 +1,108 @@
 # Update History
 ## WPF Versions
+### 0.6.5, Nov 29 2020
+* Merged CustomizedSettings branch into master branch
+### 0.6.5, Nov 28 2020, CustomizedSettings branch
+* THIS UPDATE DOES NOT INHERITS OLD VERSION’S CONFIGURATIONS
+* Changed to use customized config saving feature instead of windows default, and save config files in an installation directory, only except when installation directory is under ‘Program Files’ include ‘(x86)’ then saving files in ‘%appdata%’
+* Minor performance improvement
+### 0.6.4, Aug 31 2020, CustomizedSettings branch
+* Changing coreaudio behaviors
+### 0.6.3, Aug 2 2020, CustomizedSettings branch
+* Fixed to update main window title after #18
+* Changed to don’t calculate elapsed time in audio control task when ACDev is not visible
+### 0.6.2, Aug 2 2020, CustomizedSettings branch
+* Merged #18
+### 0.5.19, Aug 2 2020
+* Merged #18
+* Fixed class name confusion
+### 0.6.1, Aug 2 2020, CustomizedSettings branch
+* Fixed to calculate auto control elapsed time difference correctly
+* Fixed mutex release error for not owned mutex
+* Fixed to dispose session correctly
+* Fixed to remove disposed session from session list
+* Added newsession event to correctly read saved session data
+* Changed to update session panel when session added/removed event instead of data polling
+### 0.6.0, May 13 2020, CustomizedSettings branch
+* Changing configuration storing system
+* Changed to save config and log files in installed directory if it’s not under “Program Files”, otherwise save them in the directory under “Appdata” which is same as current
+* Added key event control for manual set window
+* Deleted several unused classes
+### 0.5.18, Apr 29 2020
+* Changed to not show window title if it’s same as the session name
+* Changed limitation of Relative to 1/9~x9 from 1/4~x4
+* Added manual set button on context menu of session indicators
+### 0.5.17, Mar 24 2020
+* Changed to sort sessions with its name instead of PID
+### 0.5.16, Mar 24 2020
+* Fixed to update session values properly when read saved session configs
+* Changed and Fixed several visual issues
+### 0.5.15, Mar 21 2020
+* Added to save Session config data into file(.conf) under logging dir(%appdata%\WaleAudioControl)
+* Fixed minor bugs
+### 0.5.14, Mar 18 2020
+* Added Windows Sound Setting button, Windows Volume Mixer button on context menu
+* Added Static mode which can set all apps’ volume to fixed level
+* Changed to rearrange context menu
+* Changed default min level to 0.002 from 0.001
+### 0.5.13, Nov 10 2019
+* Added session activity check in session control task
+### 0.5.12, OCT 31 2019
+* Added collapse sub sessions config(in progress)
+* Changed to restart app only when default device is changed
+* Change to split controller thread to each session(in progress) 
+* Updated ExcList
+* Update localization (in progress)
+### 0.5.11, JUN 20 2019
+* fixed relative value label to show correct relative factor when in advanced view
+* fixed to not crash when failed to get icon from process
+* added app restart button on context menu
+* added touch scroll on log tab
+* changed audio control logging interval to 100,000 from 10,000
+* changed ide to VS2019 from VS2017 
+* testing to restart controller correctly when audio device is changed
+### 0.5.10, Mar 24 2019
+* fixed issue which muted sessions become to auto-excluded
+* fixed master peak bar is not properly rendered when unit is dB
+* added icon on session information, user can choose whether to show or not
+* added to change session name to blue when session is auto-excluded
+### 0.5.9, Mar 15 2019
+* added audio unit setting to change unit between linear and dB
+* added MSIX package, test
+* added inheritance of previous version of app properties.settings
+### 0.5.8, Mar 05 2019
+* changed base factor of relative to 4 from 2, so that, relative changes volume /4(-12dB) ~ *4(+12dB)
+* changed to show controlled data on view page, raw data was shown before
+* changed config tab and session render method to storyboard (for changing main window height)
+* changed titlebar and main window mouse event
+* changed name of detailed view to advanced view and few configurations are visible along with advanced view
+* minor change on styling to show version and dev panel
+### 0.5.7, Feb 22 2019
+* fix sound on checkbox disappearance -ReqCk
+* changed to sort sessions on session panel by its name
+* changed to on/off when click session name instead of audio include/exclude
+* changed session control method for calculation speed
+* changed to simplify help message
+* changed to auto exclude when session is muted
+* added localization project to solution
+* added app update check project to solution
+* minor update for code efficiency and bugfix. simplify INotifyPropertyChanged.
+### 0.5.6, Feb 15 2019
+* fixed mute checkbox behavior
+* fixed to don’t create the new explorer process which remains after Wale is exited
+* changed to sort audio devices by name on device map
+* added text block to show current audio device
+* added to update min-height of main window when master device update
+* added to show the processID on session tooltip
+* minor change on log
+### 0.5.5, Feb 12 2019
+* fixed to restart audio controller when master device is changed
+* changed to show build number when dev view is enabled
+* changed default Target level to 0.15(about -8dB) from 0.25
+* changed help message
+* added mute control on session, muted sessions will be set to translucent 
+* minor change on versioning
+* minor change on internal UI structure
 ### 0.5.4, Feb 09 2019
 * fixed UI for device which is not standard resolution
 ### 0.5.3, Feb 08 2019
