@@ -1,3 +1,10 @@
+# Table of contents
+1. [Virus False Positive](https://github.com/catright/Wale/wiki/Known-issues#virus-false-positive)
+2. [Recording volume is too low](https://github.com/catright/Wale/wiki/Known-issues#recording-volume-is-too-low)
+3. [Error on graph](https://github.com/catright/Wale/wiki/Known-issues#Error on graph)
+4. [Automatic control stops randomly](https://github.com/catright/Wale/wiki/Known-issues#automatic-control-stops-randomly)
+5. [Failure of Audio device](https://github.com/catright/Wale/wiki/Known-issues#failure-of-audio-device)
+
 # Virus False Positive
 **SOME ANTI-VIRUSES MARKS WALE(later than 0.3.4) AS FALSE POSITIVE. The app is COMFIRMED AS VIRUS FREE via full analysis by F-Secure and BitDefender. _Jan 25, 2019._**
 I always test the app on virustotal and get confirmation it's clean from some AV providers before release.
@@ -19,6 +26,12 @@ This is occurred because Wale controls recorder's recording volume too. I'm plan
     </value>
 </setting>
 ```
+# Error on graph
+"OxyPlot exception: XAxis not defined." error occurs when advanced view is re-activated in config page after the plot is drawed once.
+### Temporary solution
+1. open another page and then come back to config page.
+2. move plot by right-click drag
+
 # Automatic control stops randomly
 This is commonly occurs when the audio device's state, setting or something else is changed. WALE tries to restart automatically when controller stops detected but sometimes this action might also be failed. I'm still finding what exact change is triggering this.
 ### Temporary solution
