@@ -1,3 +1,9 @@
+# Table of contents
+1. [Before use](#before-use)
+2. [Usage](#usage)
+3. [Tips](#tips)
+4. [System Description](#system-description)
+
 # Before use
 ### First
 If you just want to control every apps manually, I recommend _EarTrumpet_ which is much more stable, fancy, and easy to use. I also using it more than several years. You can download it on Microsoft store.
