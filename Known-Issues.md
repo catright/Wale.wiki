@@ -1,5 +1,5 @@
 # Table of contents
-1. [Virus False Positive](https://github.com/catright/Wale/wiki/Known-issues#virus-false-positive)
+1. [Virus False Positive](#virus-false-positive)
 2. [Recording volume is too low](https://github.com/catright/Wale/wiki/Known-issues#recording-volume-is-too-low)
 3. [Error on graph](https://github.com/catright/Wale/wiki/Known-issues#Error-on-graph)
 4. [Automatic control stops randomly](https://github.com/catright/Wale/wiki/Known-issues#automatic-control-stops-randomly)
