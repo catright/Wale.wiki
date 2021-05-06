@@ -43,7 +43,7 @@ This setting would be cleared when you update the app.
 
 ***
 
-# Wale System Description
+# System Description
 ## View(F2)
 ### MASTER CONTROL - Left panel
 Controls volume of current default render device with mouse wheel on anywhere of master tab. Control step is on small textbox which a left one of two of them.  
