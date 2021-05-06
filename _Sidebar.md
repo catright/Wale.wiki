@@ -1,3 +1,9 @@
+# Home
+1. [Before use](#before-use)
+2. [Usage](https://github.com/catright/Wale/wiki#usage)
+3. [Tips](https://github.com/catright/Wale/wiki#tips)
+4. [System Description](https://github.com/catright/Wale/wiki#wale-system-description)
+
 # Known Issues
 1. [Virus False Positive](https://github.com/catright/Wale/wiki/Known-issues#virus-false-positive)
 2. [Recording volume is too low](https://github.com/catright/Wale/wiki/Known-issues#recording-volume-is-too-low)
