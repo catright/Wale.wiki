@@ -1,5 +1,5 @@
 # Home
-1. [Before use](#before-use)
+1. [Before use](https://github.com/catright/Wale/wiki#before-use)
 2. [Usage](https://github.com/catright/Wale/wiki#usage)
 3. [Tips](https://github.com/catright/Wale/wiki#tips)
 4. [System Description](https://github.com/catright/Wale/wiki#wale-system-description)
