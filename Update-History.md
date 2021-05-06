@@ -1,5 +1,20 @@
 # Update History
 ## WPF Versions
+### 0.6.10, May 6 2021
+* Added general config value CompRate - compress rate, default is 0.9
+* Changed volume calculation function to use CompRate
+* Changed to not use averaging feature by default to use CompRate
+* Changed to rearrange config page
+### 0.6.9, Apr 19 2021
+* Changed to separate target level into target and limit
+* Changed auto control method for separated target and limit
+### 0.6.8, Apr 18 2021
+* Changed to restart core more aggressively
+* Changed to log an error on UpdateSession3 instead of popup messagebox
+* Fixed to show session panel properly after core is restarted
+### 0.6.7, Dec 6 2020
+### 0.6.6, Dec 4 2020
+* Changed behavior when default audio device is changed
 ### 0.6.5, Nov 29 2020
 * Merged CustomizedSettings branch into master branch
 ### 0.6.5, Nov 28 2020, CustomizedSettings branch
