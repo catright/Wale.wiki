@@ -2,7 +2,7 @@
 1. [Before use](https://github.com/catright/Wale/wiki#before-use)
 2. [Usage](https://github.com/catright/Wale/wiki#usage)
 3. [Tips](https://github.com/catright/Wale/wiki#tips)
-4. [System Description](https://github.com/catright/Wale/wiki#wale-system-description)
+4. [System Description](https://github.com/catright/Wale/wiki#system-description)
 
 # Known Issues
 1. [Virus False Positive](https://github.com/catright/Wale/wiki/Known-issues#virus-false-positive)
