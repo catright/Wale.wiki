@@ -5,7 +5,7 @@
 
 > These values are copied from Wale version 0.6.15 at Feb 27, 2022.
 
-_Just copy and paste the whole values into your WaleGeneral.conf._
+_Just copy and paste the whole values into your WaleGeneral.conf. You can find it at `Right click on tray - About Wale - Open Log`._
 
 Author's setting is very aggressive so you might needed to push your speaker volume up quite high.
 ## Values
