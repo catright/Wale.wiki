@@ -42,7 +42,6 @@ Author's setting is very aggressive so you might needed to push your speaker vol
         "ShellExperienceHost",
         "Windows Shell Experience Host",
         "Audacity",
-        "SkyrimSE",
         "foobar2000"
     ],
     "CombineSession": false,
