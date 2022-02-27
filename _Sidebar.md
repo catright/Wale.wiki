@@ -4,6 +4,8 @@
 3. [Tips](https://github.com/catright/Wale/wiki#tips)
 4. [System Description](https://github.com/catright/Wale/wiki#system-description)
 
+### [Author's Setting](https://github.com/catright/Wale/wiki/Author's-Setting)
+
 # Known Issues
 1. [Virus False Positive](https://github.com/catright/Wale/wiki/Known-issues#virus-false-positive)
 2. [Recording volume is too low](https://github.com/catright/Wale/wiki/Known-issues#recording-volume-is-too-low)
